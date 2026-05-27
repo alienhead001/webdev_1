@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bg:           #faf7ed;
+    --color-text-primary: #19371a;
+    --color-text-muted:   #5c3524;
+    --color-accent:       #d4a82f;
+    --color-border:       #eadfbb;
+    --nav-height:         72px;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-100 text-forest-900 font-sans antialiased;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-serif;
+  }
+
+  ::selection {
+    @apply bg-gold-300 text-forest-900;
+  }
+
+  img {
+    -webkit-user-drag: none;
+    user-select: none;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto;
+  }
+
+  .divider-gold {
+    @apply block w-16 h-px bg-gold-500 mt-4;
+  }
+
+  .divider-gold-center {
+    @apply block w-16 h-px bg-gold-500 mt-4 mx-auto;
+  }
+
+  .card-hover {
+    @apply transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-card;
+  }
+
+  .input-base {
+    @apply w-full border border-cream-300 bg-cream-50 rounded-sm px-4 py-3 font-sans text-sm text-forest-900 focus:outline-none focus:border-gold-500 focus:ring-1 focus:ring-gold-500 transition-colors placeholder:text-earth-400;
+  }
+
+  .label-base {
+    @apply block font-sans text-sm font-medium text-forest-800 mb-1.5;
+  }
+}
